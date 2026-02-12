@@ -1,0 +1,94 @@
+.banner{
+  background-color: rgb(57, 56, 56);
+    background-size: cover;
+    height: vh;
+}
+.images{
+    height: 70;
+    width: 60;
+    border-style: hidden;
+    border-radius: 20px;
+}
+.aaa{
+    align-items: center;
+}
+.myimg{
+    height: 250px;
+    width: 220px;
+    border-radius: 25px;
+    margin: 15;
+}
+.sizee{
+    font-size: 25;
+    }
+.sizeee{
+    font-size: 75;
+}
+.spacetop{
+    margin-top: 30;
+}
+.spacetop2{
+    margin-top: 20;
+}
+.spacebottom{
+    margin-bottom: 40;
+}
+.spacebottom2{
+    margin-bottom: 20;
+}
+.horizontal{
+    background-color: white;
+    margin: 20;
+    color: white;
+    size: 5;
+    margin: 20;
+}
+.centerise{
+    align-self: center;
+}
+.marg1{
+    margin-left: 30;
+}
+.marg11{
+    margin-left: 15;
+}
+.marggg{
+    margin-left: 35;
+}
+.marg111{
+    margin-left: 50;
+}
+.marg2{
+    margin-right: 30;
+}
+.black{
+    color: black;
+}
+.borderr{
+    border: 10;
+}
+.width{
+    width: 60%;
+}
+.hei{
+    height: 60;
+}
+.hei2{
+    height: 60;
+}
+.purp{
+    background-color: blueviolet;
+}
+.centt{
+    text-align: center;
+}
+iconn{
+    font-size: 50;
+}
+.whsmk{
+    background-color: whitesmoke;
+}
+.form-control{
+    width: 50px;
+    margin-left: 500px ;
+}
